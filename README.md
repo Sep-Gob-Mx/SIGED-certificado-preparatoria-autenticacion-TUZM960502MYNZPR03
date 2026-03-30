@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-TUZM960502MYNZPR03
+TUZM960502MYNZPR03
